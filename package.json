@@ -1,0 +1,16 @@
+{
+  "name": "range-proof-bulletproof",
+  "version": "1.0.0",
+  "description": "Simplified Bulletproof range proof (0 < v < 2^10)",
+  "type": "module",
+  "dependencies": {
+    "@noble/curves": "^2.0.1",
+    "@noble/hashes": "^2.0.1"
+  },
+  "scripts": {
+    "prove": "node prover.js > proof.json",
+    "verify": "node verifier.js proof.json",
+    "prove:debug": "DEBUG=1 node prover.js > proof.json",
+    "verify:debug": "DEBUG=1 node verifier.js proof.json"
+  }
+}
